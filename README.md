@@ -3,6 +3,13 @@
 把 DeepSeek Harness（DSH）的 Web 界面封装成 Windows 桌面应用：
 双击图标即可启动，**无需打开命令行**。
 
+## 下载
+
+前往 [Releases 页面](https://github.com/weijinzhe/deepseek_Harness_Desktop/releases) 下载：
+
+- **安装版（推荐）**：`DeepSeek Harness Desktop-Setup-1.0.0.exe` —— 安装向导，自动创建桌面/开始菜单快捷方式
+- **便携版**：`DeepSeek Harness Desktop-Portable-1.0.0.exe` —— 免安装，直接运行（首次启动需解压约 2 万个文件，请耐心等待）
+
 ## 使用说明
 
 ### 安装版（推荐）
