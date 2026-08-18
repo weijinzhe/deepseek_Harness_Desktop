@@ -1,0 +1,49 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:" />
+<title>正在启动 DeepSeek Harness…</title>
+<style>
+  html, body {
+    height: 100%;
+    margin: 0;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-family: "Segoe UI", "Microsoft YaHei", system-ui, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+  }
+  .logo {
+    width: 88px;
+    height: 88px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .logo img {
+    width: 88px;
+    height: 88px;
+  }
+  .spinner {
+    width: 28px;
+    height: 28px;
+    border: 3px solid rgba(226, 232, 240, 0.2);
+    border-top-color: #4d6bfe;
+    border-radius: 50%;
+    animation: spin 0.9s linear infinite;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .hint { font-size: 13px; color: #94a3b8; }
+</style>
+</head>
+<body>
+  <div class="logo"><img alt="DeepSeek" src="data:image/png;base64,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" /></div>
+  <div class="spinner"></div>
+  <div>正在启动 DeepSeek Harness…</div>
+  <div class="hint">首次启动需要几秒钟，请稍候</div>
+</body>
+</html>
